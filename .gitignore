@@ -1,0 +1,23 @@
+### Android / Gradle build outputs
+**/build/
+/.gradle/
+/.kotlin/
+/captures/
+/.externalNativeBuild/
+/.cxx/
+*.hprof
+
+### Local SDK and signing configuration — never commit secrets or machine paths
+/local.properties
+keystore.properties
+*.jks
+*.keystore
+
+### Android Studio / IntelliJ per-user files
+*.iml
+/.idea/
+
+### OS files and manually exported application packages
+.DS_Store
+*.apk
+*.aab
